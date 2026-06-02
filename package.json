@@ -29,7 +29,7 @@
     "eslint": "catalog:",
     "lefthook": "^2.1.6",
     "prettier": "catalog:",
-    "turbo": "^2.9.14"
+    "turbo": "^2.9.16"
   },
   "pnpm": {
     "onlyBuiltDependencies": ["esbuild", "lefthook", "@tauri-apps/cli"]
