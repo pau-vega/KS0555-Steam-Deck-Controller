@@ -27,7 +27,7 @@
     "@typescript-eslint/eslint-plugin": "^8.59.3",
     "@typescript-eslint/parser": "^8.59.3",
     "eslint": "catalog:",
-    "lefthook": "^2.1.6",
+    "lefthook": "^2.1.9",
     "prettier": "catalog:",
     "turbo": "^2.9.14"
   },
