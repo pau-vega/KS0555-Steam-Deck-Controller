@@ -25,18 +25,18 @@
     "@ks0555/tsconfig": "workspace:*",
     "@tailwindcss/vite": "^4.3.0",
     "@tauri-apps/cli": "^2.11.1",
-    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/jest-dom": "^7.0.0",
     "@testing-library/react": "^16.3.2",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
     "@types/web-bluetooth": "^0.0.21",
     "@vitejs/plugin-react": "^6.0.2",
-    "jsdom": "^29.1.1",
+    "jsdom": "^30.0.0",
     "eslint": "catalog:",
     "prettier": "catalog:",
     "tailwindcss": "^4.3.0",
     "typescript": "catalog:",
     "vite": "^8.0.13",
-    "vitest": "^4.1.6"
+    "vitest": "^4.1.10"
   }
 }
